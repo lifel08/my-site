@@ -175,7 +175,7 @@ export default function HomePage() {
 
         {/* ABOUT */}
         <section className="max-w-3xl space-y-6">
-          <SectionTitle>About</SectionTitle>
+          <SectionTitle>About me</SectionTitle>
           <div className="space-y-4 leading-relaxed text-neutral-700">
             <p>
               I’m Lisa, a freelance Web Analytics consultant specialising in
@@ -190,6 +190,21 @@ export default function HomePage() {
               and technical teams. I’m known for reliability, clear communication
               and a constructive working climate in complex team settings.
             </p>
+            <p><strong>Background</strong></p>
+            <p>I started in online marketing as an SEO Manager at an ecommerce company.
+              Working in-house, I collaborated with category teams, PIMs, CRMs and the ads team
+              and got a solid view of how online marketing works as a whole.</p>
+            <p>I then spent seven years in agencies, and in one of them I led and built up the SEO
+              and data team. Across B2B, ecommerce and SaaS projects, we handled relaunches,
+              international expansion (and consolidation), domain strategy, and the data setups
+              that teams rely on to make decisions.</p>
+            <p>During my agency years I also completed a three-month bootcamp in full-stack web development.
+              It lets me speak the language of developers and makes it easier to agree on a tracking setup that
+              works in practice.</p>
+            <p>I also hold a teaching degree for public schools. Today it helps me quickly see where people stand
+              knowledge-wise and what they need to understand more, so everyone from marketing to developers can work
+              with the same numbers.</p>
+            <p>I live in Germany and regularly work from Amsterdam, so I'm used to working across borders, languages and markets.</p>
           </div>
         </section>
 
