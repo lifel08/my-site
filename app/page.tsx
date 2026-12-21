@@ -158,7 +158,7 @@ export default function HomePage() {
             <div className="rounded-3xl border border-neutral-200 bg-white p-3">
               <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-neutral-100">
                 <Image
-                  src="/images/lisa_fellinger.jpg"
+                  src="/images/lisa_fellinger3.jpeg"
                   alt="Lisa Fellinger"
                   fill
                   sizes="(max-width: 1024px) 100vw, 42vw"

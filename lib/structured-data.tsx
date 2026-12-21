@@ -9,7 +9,7 @@ export function jsonLdPerson() {
     name: site.name,
     url: site.domain,
     jobTitle: "Web Analytics & SEO Training and Consulting",
-    image: absoluteUrl("/images/lisa_fellinger.jpg"),
+    image: absoluteUrl("/images/lisa_fellinger3.jpeg"),
     ...(site.sameAs?.length ? { sameAs: site.sameAs } : {}),
     knowsAbout: [
       "Web Analytics",
