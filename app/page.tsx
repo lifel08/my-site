@@ -167,8 +167,8 @@ export default function HomePage() {
                 />
               </div>
               <div className="mt-3 px-2 pb-1 text-sm text-neutral-600">
-                <time dateTime="2026-12" className="mb-1 block text-xs text-neutral-500">
-                  December 2026
+                <time dateTime="2027-01" className="mb-1 block text-xs text-neutral-500">
+                  January 2027
                 </time>
                 Lisa Fellinger · Web Analytics & Search Consulting (SEO/AI)
               </div>
