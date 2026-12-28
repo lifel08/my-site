@@ -1,4 +1,53 @@
-[{
+[  {
+    "title": "No LinkedIn Posts Until January: A Short Holiday Break",
+    "date": "2026-12-22",
+    "description": "A short note that I'm taking a break from LinkedIn over the holidays and will be back in January.",
+    "url": "https://www.linkedin.com/posts/lifel_no-linkedin-posts-from-me-until-january-share-7541050836525871105-yXv9",
+    "image": ""
+  },
+  {
+    "title": "Company Email Address: Why Your Own Domain Matters for Your Business",
+    "date": "2026-12-18",
+    "description": "Why a company email address on your own domain matters and what a generic mailbox says about your business.",
+    "url": "https://www.linkedin.com/posts/lifel_do-you-have-a-company-email-address-if-share-7539601393595105280-wUoy",
+    "image": ""
+  },
+  {
+    "title": "Your Tracking Can Break Overnight: CSP Blocks and the Risk to Your Analytics",
+    "date": "2026-12-15",
+    "description": "How a Content Security Policy change can silently block your tracking and why you should catch it before data goes missing.",
+    "url": "https://www.linkedin.com/posts/lifel_your-tracking-can-break-overnight-and-nobody-share-7538550336689704960-vm1g",
+    "image": "images/linkedin/2026-12-15-CSP-blocks-and-risk-on-tracking.jpg"
+  },
+  {
+    "title": "Are Google Certificates Still Worth It As a Freelancer? A Fresh Look",
+    "date": "2026-12-11",
+    "description": "Whether Google certificates are still worth the time and effort for freelancers and what they do and don't prove.",
+    "url": "https://www.linkedin.com/posts/lifel_are-google-certificates-still-worth-it-as-share-7537064677244280832-sKtj",
+    "image": "images/linkedin/2026-12-11-google-certificates-still-worth-it.jpg"
+  },
+  {
+    "title": "Can AI Tools Read Your Website When a Consent Banner Is Active?",
+    "date": "2026-12-08",
+    "description": "How consent banners can affect whether AI tools and crawlers are able to read your website content.",
+    "url": "https://www.linkedin.com/posts/lifel_can-ai-tools-read-your-website-when-a-consent-share-7535977291953401856-qS3c",
+    "image": ""
+  },
+  {
+    "title": "Focus Friend: App Recommendation for More Smartphone Focus",
+    "date": "2026-12-04",
+    "description": "A recommendation for the Focus Friend app (bubbleteagame.com) for anyone who loses their focus to their phone.",
+    "url": "https://www.linkedin.com/posts/lifel_ever-lose-your-focus-to-your-phone-and-then-share-7534527894593646592-WPjC",
+    "image": "images/linkedin/2026-12-04-bubbleteagame.com-focus-friend-app-recommendation-for-more-smartphone-focus.jpg"
+  },
+  {
+    "title": "Mainly Using ChatGPT? Thinking About Switching to Another AI Tool",
+    "date": "2026-12-01",
+    "description": "Notes for people who mainly use ChatGPT and are thinking about switching to another AI assistant.",
+    "url": "https://www.linkedin.com/posts/lifel_mainly-using-chatgpt-and-thinking-about-switching-share-7533440569004548096-iJso",
+    "image": ""
+  },
+  {
   "title": "How I See the Future with AI",
   "date": "2026-11-27",
   "description": "A hand-drawn sketch of how I see the future with AI",
