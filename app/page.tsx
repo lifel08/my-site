@@ -99,7 +99,7 @@ export default function HomePage() {
 
             <div className="flex flex-wrap gap-3">
               <PrimaryButton href="/web-analytics">Web Analytics</PrimaryButton>
-              <PrimaryButton href="/seo-consulting">Search Visibility Consulting (SEO / AI Search)</PrimaryButton>
+              <PrimaryButton href="/seo-consulting">Search Visibility Consulting (SEO Consulting / AI Search Consulting)</PrimaryButton>
               <SecondaryLink href="/publications">
                 Explore my Publications
               </SecondaryLink>
@@ -278,7 +278,7 @@ export default function HomePage() {
             <div className="flex h-full flex-col rounded-2xl border border-neutral-200 bg-white p-6">
               <div>
                 <h3 className="text-xl font-semibold tracking-tight">
-                  Search Visibility Consulting (SEO / AI Search)
+                  Search Visibility Consulting (SEO Consulting / AI Search Consulting)
                 </h3>
                 <p className="mt-3 leading-relaxed text-neutral-700">
                   I help organisations build sustainable Search Visibility growth through clear
