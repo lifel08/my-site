@@ -191,7 +191,7 @@ export default function HomePage() {
             <p>
               I’m Lisa, a freelance Web Analytics consultant specialising in
               reliable tracking and measurement architectures. I work hands-on
-              across GA4, GTM, BigQuery and Looker Studio. I help freelancers,
+              across GA4, GTM, BigQuery and Data Studio. I help freelancers,
               startups and small to medium-sized businesses improve attribution,
               data quality and decision-making.
             </p>

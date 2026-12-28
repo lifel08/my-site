@@ -19,7 +19,7 @@ export function jsonLdPerson() {
       "SEO",
       "Consent Mode",
       "BigQuery",
-      "Looker Studio",
+      "Data Studio",
       "Server-side tagging",
     ],
   };
