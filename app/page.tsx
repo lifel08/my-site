@@ -99,7 +99,7 @@ export default function HomePage() {
 
             <div className="flex flex-wrap gap-3">
               <PrimaryButton href="/web-analytics">Web Analytics</PrimaryButton>
-              <PrimaryButton href="/seo-consulting">SEO Consulting</PrimaryButton>
+              <PrimaryButton href="/seo-consulting">Search Visibility Consulting (SEO / AI Search)</PrimaryButton>
               <SecondaryLink href="/publications">
                 Explore my Publications
               </SecondaryLink>
@@ -278,16 +278,16 @@ export default function HomePage() {
             <div className="flex h-full flex-col rounded-2xl border border-neutral-200 bg-white p-6">
               <div>
                 <h3 className="text-xl font-semibold tracking-tight">
-                  SEO Consulting
+                  Search Visibility Consulting (SEO / AI Search)
                 </h3>
                 <p className="mt-3 leading-relaxed text-neutral-700">
-                  I help organisations build sustainable SEO growth through clear
+                  I help organisations build sustainable Search Visibility growth through clear
                   strategy, hands-on training and tight integration between
                   search optimisation and analytics.
                 </p>
 
                 <ul className="mt-4 list-disc space-y-1 pl-6 text-neutral-700">
-                  <li>SEO strategy definition and prioritised execution roadmap</li>
+                  <li>SEO and AI search strategy with a prioritised execution roadmap</li>
                   <li>
                     Technical SEO audits translated into actionable business
                     decisions
@@ -299,7 +299,7 @@ export default function HomePage() {
 
               <div className="mt-auto pt-6">
                 <PrimaryButton href="/seo-consulting">
-                  View SEO Consulting
+                  View Search Visibility Consulting
                 </PrimaryButton>
               </div>
             </div>
