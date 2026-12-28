@@ -176,7 +176,18 @@ export default function HomePage() {
         {/* ABOUT */}
         <section className="max-w-3xl space-y-6">
           <SectionTitle>About me</SectionTitle>
-          <div className="space-y-4 leading-relaxed text-neutral-700">
+          <div className="flow-root space-y-4 leading-relaxed text-neutral-700">
+            <figure className="float-left mb-2 mr-5 w-32 sm:w-40">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-xl bg-neutral-100">
+                <Image
+                  src="/images/lisa_fellinger2.jpg"
+                  alt="Lisa Fellinger"
+                  fill
+                  sizes="(max-width: 640px) 128px, 160px"
+                  className="object-cover object-left"
+                />
+              </div>
+            </figure>
             <p>
               I’m Lisa, a freelance Web Analytics consultant specialising in
               reliable tracking and measurement architectures. I work hands-on
