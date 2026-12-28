@@ -66,7 +66,7 @@ export default function ContentHubPage() {
       <div className="space-y-10">
         <header className="space-y-3">
           <h1 className="text-4xl font-semibold">Publications</h1>
-          <p className="text-lg text-neutral-700">Selected LinkedIn posts and articles.</p>
+          <p className="text-lg text-neutral-700">Overview over my LinkedIn posts.</p>
         </header>
 
         <section className="space-y-4">
