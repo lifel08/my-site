@@ -314,7 +314,8 @@ export default function HomePage() {
           <SectionTitle>Publications</SectionTitle>
           <p className="leading-relaxed text-neutral-700">
             I publish practical insights on LinkedIn and sometimes in-depth
-            articles on analytics, SEO and privacy-aware measurement.
+            articles about analytics, SEO, generative search (GEO) and
+            privacy-aware measurement.
           </p>
           <div>
             <SecondaryLink href="/publications">Go to My Publications</SecondaryLink>
