@@ -90,12 +90,12 @@ export default function ContentHubPage() {
 
       <div className="space-y-10">
         <header className="space-y-3">
-          <h1 className="text-4xl font-semibold">Publications</h1>
+          <h1 className="text-4xl font-semibold">Publications: Web Analytics, SEO & AI Visibility</h1>
           <p className="text-lg text-neutral-700">Practical notes from my work as a freelance web analytics and SEO consultant on LinkedIn: tracking and consent, Google Tag Manager, GA4, AI visibility and freelancing. Filter by topic or start with my top posts.</p>
         </header>
 
         <section className="space-y-4">
-          <h2 className="text-2xl font-semibold">Newest</h2>
+          <h2 className="text-2xl font-semibold">Latest LinkedIn Posts</h2>
 
           <PublicationsClient
             initialItems={initialItems}
