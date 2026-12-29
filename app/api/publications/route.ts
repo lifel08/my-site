@@ -1,9 +1,27 @@
 import { NextResponse } from "next/server";
 import { getAllArticles, getLinkedInPosts } from "@/lib/content";
+import { getTopics, type PublicationTopic } from "@/lib/publication-topics";
 
 type FeedItem =
-  | { type: "linkedin"; title: string; date: string; description?: string; url: string; image?: string }
-  | { type: "article"; title: string; date: string; description?: string; slug: string };
+  | {
+      type: "linkedin";
+      title: string;
+      date: string;
+      description?: string;
+      url: string;
+      image?: string;
+      topics: PublicationTopic[];
+      featured?: boolean;
+    }
+  | {
+      type: "article";
+      title: string;
+      date: string;
+      description?: string;
+      slug: string;
+      topics: PublicationTopic[];
+      featured?: boolean;
+    };
 
 function sortByDateDesc(items: FeedItem[]) {
   return [...items].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
@@ -20,7 +38,9 @@ function getFeed(): FeedItem[] {
       date: p.date,
       description: p.description,
       url: p.url,
-      image: (p as any).image as string | undefined,
+      image: p.image,
+      topics: getTopics({ title: p.title, description: p.description, topics: p.topics }),
+      featured: p.featured,
     })),
     ...articles.map((a) => ({
       type: "article" as const,
@@ -28,6 +48,7 @@ function getFeed(): FeedItem[] {
       title: a.title,
       date: a.date,
       description: a.description,
+      topics: getTopics({ title: a.title, description: a.description, topics: a.topics }),
     })),
   ]);
 }
@@ -38,8 +59,14 @@ export function GET(req: Request) {
   const { searchParams } = new URL(req.url);
   const offset = Math.max(0, Number(searchParams.get("offset") ?? "0"));
   const limit = Math.min(50, Math.max(1, Number(searchParams.get("limit") ?? "12")));
+  const requestedFilter = searchParams.get("filter");
 
-  const feed = getFeed();
+  const allItems = getFeed();
+  const feed = requestedFilter === "top-posts"
+    ? allItems.filter((item) => item.featured === true)
+    : requestedFilter && ["seo", "ai-visibility", "web-analytics", "freelancing"].includes(requestedFilter)
+      ? allItems.filter((item) => item.topics.includes(requestedFilter as PublicationTopic))
+      : allItems;
   const items = feed.slice(offset, offset + limit);
 
   return NextResponse.json({

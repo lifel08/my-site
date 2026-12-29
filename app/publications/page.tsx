@@ -30,6 +30,17 @@ function sortByDateDesc(items: FeedItem[]) {
   return [...items].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 }
 
+function getFilterCounts(items: FeedItem[]) {
+  return {
+    all: items.length,
+    seo: items.filter((item) => item.topics.includes("seo")).length,
+    "ai-visibility": items.filter((item) => item.topics.includes("ai-visibility")).length,
+    "web-analytics": items.filter((item) => item.topics.includes("web-analytics")).length,
+    freelancing: items.filter((item) => item.topics.includes("freelancing")).length,
+    "top-posts": items.filter((item) => item.featured === true).length,
+  };
+}
+
 const title = "Publications | Practical Insights on Web Analytics, SEO & Measurement – Lisa Fellinger";
 const description = "Selected LinkedIn posts and articles on web analytics, SEO and measurement with a focus on practical application and clear explanations.";
 
@@ -65,6 +76,8 @@ export default function ContentHubPage() {
       topics: getTopics({ title: a.title, description: a.description, topics: a.topics }),
     })),
   ]);
+  const initialItems = feed.slice(0, 12);
+  const filterCounts = getFilterCounts(feed);
 
   const breadcrumb = jsonLdBreadcrumb([
     { name: "Home", path: "/" },
@@ -84,7 +97,11 @@ export default function ContentHubPage() {
         <section className="space-y-4">
           <h2 className="text-2xl font-semibold">Newest</h2>
 
-          <PublicationsClient items={feed} />
+          <PublicationsClient
+            initialItems={initialItems}
+            initialHasMore={initialItems.length < feed.length}
+            filterCounts={filterCounts}
+          />
         </section>
       </div>
     </>

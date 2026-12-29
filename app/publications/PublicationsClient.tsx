@@ -1,8 +1,9 @@
 "use client"; // Required for interactive filter state and button click handling.
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import posthog from "posthog-js";
 
 type FeedItem =
   | {
@@ -141,13 +142,57 @@ const FILTERS: { id: FilterId; label: string }[] = [
   { id: "freelancing", label: "Freelancing" },
 ];
 
-export function PublicationsClient({ items }: { items: FeedItem[] }) {
-  const [activeFilter, setActiveFilter] = useState<FilterId>("all");
+type TopicFilter = "seo" | "ai-visibility" | "web-analytics" | "freelancing";
+type FilterCounts = Record<"all" | "top-posts" | TopicFilter, number>;
 
-  const countForFilter = (filter: FilterId) => {
-    if (filter === "all") return items.length;
-    if (filter === "top-posts") return items.filter((item) => item.featured === true).length;
-    return items.filter((item) => item.topics.includes(filter)).length;
+export function PublicationsClient({
+  initialItems,
+  initialHasMore,
+  filterCounts,
+}: {
+  initialItems: FeedItem[];
+  initialHasMore: boolean;
+  filterCounts: FilterCounts;
+}) {
+  const [items, setItems] = useState<FeedItem[]>(initialItems);
+  const [nextOffset, setNextOffset] = useState(initialItems.length);
+  const [hasMore, setHasMore] = useState(initialHasMore);
+  const [loading, setLoading] = useState(false);
+  const [activeFilter, setActiveFilter] = useState<FilterId>("all");
+  const filterRequestId = useRef(0);
+
+  const countForFilter = (filter: FilterId) => filterCounts[filter];
+
+  const loadMore = async () => {
+    if (!hasMore || loading) return;
+
+    const requestId = filterRequestId.current;
+    setLoading(true);
+    try {
+      const filterQuery = activeFilter === "all" ? "" : `&filter=${activeFilter}`;
+      const res = await fetch(
+        `/api/publications?offset=${nextOffset}&limit=12${filterQuery}`,
+        { cache: "no-store" }
+      );
+      if (!res.ok) throw new Error("fetch_failed");
+
+      const data: {
+        items: FeedItem[];
+        nextOffset: number;
+        hasMore: boolean;
+      } = await res.json();
+
+      if (requestId === filterRequestId.current) {
+        setItems((prev) => [...prev, ...data.items]);
+        posthog.capture("publications_more_loaded", {
+          items_loaded: data.items.length,
+        });
+        setNextOffset(data.nextOffset);
+        setHasMore(data.hasMore);
+      }
+    } finally {
+      if (requestId === filterRequestId.current) setLoading(false);
+    }
   };
 
   const matchesFilter = (item: FeedItem) => {
@@ -157,6 +202,37 @@ export function PublicationsClient({ items }: { items: FeedItem[] }) {
   };
 
   const visibleCount = items.filter(matchesFilter).length;
+
+  const changeFilter = async (filter: FilterId) => {
+    if (filter === activeFilter) return;
+    const requestId = ++filterRequestId.current;
+    setActiveFilter(filter);
+    setItems([]);
+    setNextOffset(0);
+    setHasMore(false);
+    setLoading(true);
+
+    try {
+      const filterQuery = filter === "all" ? "" : `&filter=${filter}`;
+      const res = await fetch(`/api/publications?offset=0&limit=12${filterQuery}`, {
+        cache: "no-store",
+      });
+      if (!res.ok) throw new Error("fetch_failed");
+
+      const data: {
+        items: FeedItem[];
+        nextOffset: number;
+        hasMore: boolean;
+      } = await res.json();
+      if (requestId === filterRequestId.current) {
+        setItems(data.items);
+        setNextOffset(data.nextOffset);
+        setHasMore(data.hasMore);
+      }
+    } finally {
+      if (requestId === filterRequestId.current) setLoading(false);
+    }
+  };
 
   return (
     <div className="space-y-6">
@@ -172,7 +248,7 @@ export function PublicationsClient({ items }: { items: FeedItem[] }) {
               key={filter.id}
               type="button"
               aria-pressed={active}
-              onClick={() => setActiveFilter(filter.id)}
+              onClick={() => void changeFilter(filter.id)}
               className={`rounded-full border border-neutral-300 px-3 py-2 text-sm font-medium text-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff6400] ${active ? "border-[#FF6400] bg-[#fafafa] text-black shadow-md" : ""}`}
             >
               {filter.label} ({countForFilter(filter.id)})
@@ -181,24 +257,32 @@ export function PublicationsClient({ items }: { items: FeedItem[] }) {
         })}
       </div>
 
-      {visibleCount === 0 ? (
+      {visibleCount === 0 && !loading ? (
         <p className="text-neutral-700">No publications match this filter.</p>
       ) : null}
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-        {items.map((item, idx) => (
-          <div
-            key={item.type === "linkedin" ? `li:${item.url}:${idx}` : `a:${item.slug}:${idx}`}
-            hidden={!matchesFilter(item)}
-          >
-            {item.type === "linkedin" ? (
-              <LinkedInCard item={item} />
-            ) : (
-              <ArticleCard item={item} />
-            )}
-          </div>
-        ))}
+        {items.map((item, idx) =>
+          item.type === "linkedin" ? (
+            <LinkedInCard key={`li:${item.url}:${idx}`} item={item} />
+          ) : (
+            <ArticleCard key={`a:${item.slug}:${idx}`} item={item} />
+          )
+        )}
       </div>
+
+      {hasMore ? (
+        <div className="flex justify-center">
+          <button
+            type="button"
+            onClick={loadMore}
+            disabled={loading}
+            className="rounded-full border border-neutral-300 bg-white px-4 py-2 text-sm text-neutral-800 hover:bg-neutral-50 disabled:opacity-60"
+          >
+            {loading ? "Loading…" : "Load more"}
+          </button>
+        </div>
+      ) : null}
     </div>
   );
 }

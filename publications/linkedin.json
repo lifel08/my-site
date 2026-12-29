@@ -1,4 +1,5 @@
-[  {
+[
+  {
     "title": "No LinkedIn Posts Until January: A Short Holiday Break",
     "date": "2026-12-22",
     "description": "A short note that I'm taking a break from LinkedIn over the holidays and will be back in January.",
@@ -17,14 +18,14 @@
     "date": "2026-12-15",
     "description": "How a Content Security Policy change can silently block your tracking and why you should catch it before data goes missing.",
     "url": "https://www.linkedin.com/posts/lifel_your-tracking-can-break-overnight-and-nobody-share-7538550336689704960-vm1g",
-    "image": "images/linkedin/2026-12-15-CSP-blocks-and-risk-on-tracking.jpg"
+    "image": "/images/linkedin/2026-12-15-CSP-blocks-and-risk-on-tracking.jpg"
   },
   {
     "title": "Are Google Certificates Still Worth It As a Freelancer? A Fresh Look",
     "date": "2026-12-11",
     "description": "Whether Google certificates are still worth the time and effort for freelancers and what they do and don't prove.",
     "url": "https://www.linkedin.com/posts/lifel_are-google-certificates-still-worth-it-as-share-7537064677244280832-sKtj",
-    "image": "images/linkedin/2026-12-11-google-certificates-still-worth-it.jpg"
+    "image": "/images/linkedin/2026-12-11-google-certificates-still-worth-it.jpg"
   },
   {
     "title": "Can AI Tools Read Your Website When a Consent Banner Is Active?",
@@ -38,7 +39,7 @@
     "date": "2026-12-04",
     "description": "A recommendation for the Focus Friend app (bubbleteagame.com) for anyone who loses their focus to their phone.",
     "url": "https://www.linkedin.com/posts/lifel_ever-lose-your-focus-to-your-phone-and-then-share-7534527894593646592-WPjC",
-    "image": "images/linkedin/2026-12-04-bubbleteagame.com-focus-friend-app-recommendation-for-more-smartphone-focus.jpg"
+    "image": "/images/linkedin/2026-12-04-bubbleteagame.com-focus-friend-app-recommendation-for-more-smartphone-focus.jpg"
   },
   {
     "title": "Mainly Using ChatGPT? Thinking About Switching to Another AI Tool",
@@ -48,520 +49,524 @@
     "image": ""
   },
   {
-  "title": "How I See the Future with AI",
-  "date": "2026-11-27",
-  "description": "A hand-drawn sketch of how I see the future with AI",
-  "url": "https://www.linkedin.com/posts/lifel_just-a-little-hand-drawn-sketch-please-don-share-7531991111108562945-4gyx",
-  "image": "images/linkedin/2026-11-27-drawing-future-with-ai.jpg"
-},
-{
-  "title": "From a Sitemap Workflow to Everyday AI Automation",
-  "date": "2026-11-24",
-  "description": "How a Screaming Frog, Google Cloud Storage and Google Sheets workflow keeps a sitemap up to date and why looking at daily work is a good place to start with AI.",
-  "url": "https://www.linkedin.com/posts/lifel_i-recently-created-a-sitemap-update-workflow-share-7530903826753560579-zwuo",
-  "image": "images/linkedin/2026-11-24-sitemap-update-workflow-automation.jpg"
-},
-{
-  "title": "Recap: SEODay Köln",
-  "date": "2026-11-20",
-  "description": "A recap of SEODay in Cologne, with a look at the SEO and GEO topics from the day.",
-  "url": "https://www.linkedin.com/posts/lifel_seoday-seo-geo-share-7529453708175249408-fDH1",
-  "image": "images/linkedin/2026-11-20-recap-seo-day-koeln.jpg"
-},
-{
-  "title": "Heading to SEODay Köln This Thursday",
-  "date": "2026-11-17",
-  "description": "A short announcement that I'm attending SEODay in Cologne this Thursday.",
-  "url": "https://www.linkedin.com/posts/lifel_this-thursday-im-heading-to-seoday-ai-ugcPost-7528366619388174336-GM-h",
-  "image": "images/linkedin/2026-11-17-seo-d-ay-koeln-agenda-snapshot.jpg"
-},
-{
-  "title": "Pre-Vacation Checklist for Freelancers: What to Sort Out Before You Go Offline",
-  "date": "2026-10-27",
-  "description": "A practical checklist for freelancers to run through before going on vacation, so time off stays truly off.",
-  "url": "https://www.linkedin.com/posts/lifel_for-a-good-reason-a-pre-vacation-checklist-share-7520756541399060480-MWYQ",
-  "image": ""
-},
-{
-  "title": "Canaries in the Coal Mine: Six Facts About AI and Jobs, and Why Your Job Will Change Rather Than Disappear",
-  "date": "2026-10-23",
-  "description": "A look at the research on AI's early employment effects, and why the takeaway for analysts and marketers is that roles will change, not vanish.",
-  "url": "https://www.linkedin.com/posts/lifel_canaries-in-the-coal-mine-six-facts-about-share-7519292091332722688-XmHC",
-  "image": "images/linkedin/2026-10-23-article-teaser-canaries-in-the-coal-mine.jpg"
-},
-{
-  "title": "AI Terminology Cheat Sheet for Industry Events",
-  "date": "2026-10-20",
-  "description": "A short vocabulary refresher for AI talks at conferences, so one unfamiliar term doesn't make you lose the thread.",
-  "url": "https://www.linkedin.com/posts/lifel_going-to-an-industry-event-soon-featuring-share-7518204951685386240-JdEN",
-  "image": "images/linkedin/2026-10-20-ai-vocabulary-in-conferences.jpg"
-},
-{
-  "title": "Cookie Consent Banners in Germany: Practice What You Preach",
-  "date": "2026-10-16",
-  "description": "A web analytics consultant's view on consent banners, including why requirements in the German market can be stricter than many expect.",
-  "url": "https://www.linkedin.com/posts/lifel_practice-what-you-preach-on-consent-banners-ugcPost-7516755340676202496-lNqO",
-  "image": "images/linkedin/2026-10-16-cookie-banner-opt-out-testing.jpg"
-},
-{
-  "title": "How to Check Which GTM Containers Are Installed on a Website",
-  "date": "2026-10-13",
-  "description": "How to quickly find out which Google Tag Manager containers run on a site, beyond checking the source code.",
-  "url": "https://www.linkedin.com/posts/lifel_how-did-you-check-so-quickly-which-gtm-containers-share-7515668107823083521-DUmX",
-  "image": ""
-},
-{
-  "title": "AI Search Meeting Bingo: 7 Phrases That Deserve a Follow-Up Question",
-  "date": "2026-10-09",
-  "description": "A lighthearted bingo of the phrases heard in AI visibility meetings, such as \"we need to be visible in AI\", and the questions worth asking next.",
-  "url": "https://www.linkedin.com/posts/lifel_we-need-to-be-visible-in-ai-or-7-phrases-share-7514218357047357440-EgS0",
-  "image": ""
-},
-{
-  "title": "PostHog Tested: Analytics, Heatmaps and Session Replay on a Small Website",
-  "date": "2026-10-06",
-  "description": "Hands-on notes from installing PostHog with an AI-assisted setup: what worked, what needs manual checking, and why privacy and consent are part of the setup.",
-  "url": "https://www.linkedin.com/posts/lifel_do-you-know-posthog-with-ai-tools-appearing-ugcPost-7513131276359454720-D3Ri",
-  "image": "images/linkedin/2026-10-06-posthog-testing.mov"
-},
-{
-  "title": "Naming Freelance Services: Why Consistent Service Names Matter",
-  "date": "2026-10-02",
-  "description": "What freelancing taught me about naming my own services, and why consistent naming across two clear areas of work makes them easier to understand.",
-  "url": "https://www.linkedin.com/posts/lifel_one-thing-ive-learned-about-freelancing-share-7511681559054430208-0Ujz",
-  "image": ""
-},
-{
-  "title": "Data Analytics Bingo 🎯",
-  "date": "2026-09-29",
-  "description": "A lighthearted look at the recurring phrases, metrics, and assumptions that keep resurfacing in analytics conversations — often without enough evidence behind them.",
-  "url": "https://www.linkedin.com/posts/lifel_data-analytics-bingo-things-we-say-all-activity-7510594571400040448-PWrO",
-  "image": ""
-},
-{
-  "title": "I started freelancing this year and as a newbie, taxes come with quite a few things to figure out.",
-  "date": "2026-09-25",
-  "description": "Freelancing has brought a lot of learning curves — and taxes is one of the more practical, less glamorous ones. A short reflection on what it means to run a small business beyond the actual work.",
-  "url": "https://www.linkedin.com/posts/lifel_i-started-freelancing-this-year-and-as-a-activity-7509145036714876928-d7Oi",
-  "image": ""
-},
-{
-  "title": "I've been looking more closely at attribution tools lately.",
-  "date": "2026-09-22",
-  "description": "Attribution is becoming more interesting — and more difficult — as cookies, consent, and platform data become less reliable. A short note on where I think the tooling is heading and where it still falls short.",
-  "url": "https://www.linkedin.com/posts/lifel_ive-been-looking-more-closely-at-attribution-activity-7508057950213738496-b2xh",
-  "image": ""
-},
-{
-  "title": "Analytics Pioneers Recap",
-  "date": "2026-09-18",
-  "description": "A quick recap from my first visit to Analytics Pioneers: a great mix of practical discussions, smart people, and fresh ideas around measurement, data quality, and the analytics ecosystem.",
-  "url": "https://www.linkedin.com/posts/lifel_recap-of-my-first-visit-to-the-analytics-activity-7506612572205309952-7Kjm",
-  "image": "images/linkedin/2026-09-18-analytics-pioneers-munich-2026-recap.jpg"
-},
-{
-  "title": "Finding the cause of crawl errors can feel like looking for a needle in a haystack.",
-  "date": "2026-09-15",
-  "description": "Crawl errors are a classic SEO problem: simple to describe, but often messy to diagnose. A note on how hard it can be to isolate the real cause when the signals are fragmented and noisy.",
-  "url": "https://www.linkedin.com/posts/lifel_finding-the-cause-of-crawl-errors-can-feel-activity-7505521329777926146-xYzs",
-  "image": "images/linkedin/2026-09-15-crawl-errors-chart-google-search-console.jpg"
-},
-{
-  "title": "Analytics Pioneers' event teaser",
-  "date": "2026-09-11",
-  "description": "A quick teaser ahead of the Analytics Pioneers event: a lot to learn, plenty of relevant conversations, and a strong reminder that the analytics community is still full of brilliant and practical people.",
-  "url": "https://www.linkedin.com/posts/lifel_form-this-weekend-on-i-am-finally-back-in-activity-7504071604788785152-PqBJ",
-  "image": "images/linkedin/2026-09-11-back-in-munich-visit-analytics-pioneers-event.jpg"
-},
-{
-  "title": "We can measure AI visibility. But what does “good” actually look like?",
-  "date": "2026-09-08",
-  "description": "AI visibility is increasingly measurable, but the real challenge is deciding what to optimise for. A short reflection on why visibility metrics are useful — and why they still need context.",
-  "url": "https://www.linkedin.com/posts/lifel_we-can-measure-ai-visibility-but-what-does-activity-7502984460158738432-jJqJ",
-  "image": ""
-},
-{
-  "title": "Unpopular AI opinion",
-  "date": "2026-09-04",
-  "description": "A candid take on where AI is often oversold: it can be genuinely useful, but the hype sometimes hides the operational and strategic realities behind it.",
-  "url": "https://www.linkedin.com/posts/lifel_unpopular-opinion-it-seems-like-ai-was-supposed-activity-7501534901410701312-ZOjf",
-  "image": ""
-},
-{
-  "title": "My takeaway from my LinkedIn break in August?",
-  "date": "2026-09-01",
-  "description": "After a short break from posting, I came back with a clearer sense of what actually matters online: less pressure, more intention, and better focus on what is worth sharing.",
-  "url": "https://www.linkedin.com/posts/lifel_my-takeaway-from-my-linkedin-break-in-august-activity-7500447519538307072-MIsj",
-  "image": ""
-},
-{
-  "title": "I will take a summer break from posting on LinkedIn.",
-  "date": "2026-07-31",
-  "description": "A short note about taking a summer break from posting and why it can be useful to step back from constant publishing without losing momentum altogether.",
-  "url": "https://www.linkedin.com/posts/lifel_a-small-note-for-august-from-posting-on-activity-7488851392888025088-657o",
-  "image": "images/linkedin/2026-07-31-linkedin-posting-break-august.jpg"
-},
-{
-  "title": "UTMs are great. Just not for everything",
-  "date": "2026-07-28",
-  "description": "UTMs are very useful when you want to understand where website visitors came from. But...",
-  "url": "https://www.linkedin.com/posts/lifel_utms-are-great-just-not-for-everything-activity-7487764161679130624-OY5o",
-  "image": "images/linkedin/2026-07-28-unassigned-traffic-caused-by-utms-ga4-exploration-report.jpg"
-},
-{
-  "title": "Simple explanations depend on who is listening",
-  "date": "2026-07-24",
-  "description": "I recently gave an interview about tracking and data protection. My interview partner was a student who does not work in this field.",
-  "url": "https://www.linkedin.com/posts/lifel_simple-explanations-depend-on-who-is-listening-activity-7486314734930247680-eh1F",
-  "image": ""
-},
-{
-  "title": "Google Tag Gateway is not equal to server-side Tracking with Google Tag Manager",
-  "date": "2026-07-21",
-  "description": "I recently had this again in a developer conversation for a new project. We were talking about Consent Mode for quite a while.",
-  "url": "https://www.linkedin.com/posts/lifel_ga4-googletagmanager-digitalmarketing-activity-7485232066587189248-29FV",
-  "image": "images/linkedin/2026-07-21-repost-dana-ditomaso-gtm-vs-gtg.jpg"
-},
-{
-  "title": "I post twice a week on LinkedIn",
-  "date": "2026-07-17",
-  "description": "One post is usually more related to my professional field.The other one is usually a bit more personal...",
-  "url": "https://www.linkedin.com/posts/lifel_i-post-twice-a-week-on-linkedin-one-post-activity-7483777924865867777-neYp",
-  "image": "images/linkedin/2026-07-17-buffer-linkedin-feed.jpg"
-},
-{
-  "title": "Test your mobile functionality",
-  "date": "2026-07-14",
-  "description": "How often do we actually test things on mobile?",
-  "url": "https://www.linkedin.com/posts/lifel_test-your-mobile-functionality-on-many-activity-7482690680092409856-E56M",
-  "image": "images/linkedin/2026-07-14-active-users-by-device-category-ga4.jpg"
-},
-{
-  "title": "Freelancing: 3 beliefs I’ve personally already started throwing overboard.",
-  "date": "2026-07-10",
-  "description": "But there are already a few beliefs I can cautiously let go of for myself. 1.Freelancing is lonely, as you don’t have colleagues anymore...",
-  "url": "https://www.linkedin.com/posts/lifel_freelancing-3-beliefs-ive-personally-already-activity-7481241086989012993-CaWV",
-  "image": ""
-},
-{
-  "title": "A small note from my side",
-  "date": "2026-06-30",
-  "description": "I’m in Croatia this week and will take a short LinkedIn break as well",
-  "url": "https://www.linkedin.com/posts/lifel_a-small-note-from-my-side-im-in-croatia-activity-7477617254319259648-NMx0",
-  "image": "images/linkedin/2026-06-30-freelancing-holidays.jpg"
-},
-{
-  "title": "Freelancers and holidays",
-  "date": "2026-06-26",
-  "description": "I think this is one of the things that sounds simple from the outside. Just take holidays. But in practice, it can feel a bit more complicated.",
-  "url": "https://www.linkedin.com/posts/lifel_freelancers-and-holidays-i-think-this-is-activity-7476167448652754944-XQOY",
-  "image": ""
-},
-{
-  "title": "AI analytics tools: Many new tools and services are currently appearing in the data analytics world.",
-  "date": "2026-06-23",
-  "description": "One category becoming increasingly popular: semantic layer / AI analytics tools. At first glance, they almost feel magical. ",
-  "url": "https://www.linkedin.com/posts/lifel_ai-analytics-tools-many-new-tools-and-services-activity-7475080690238160896-5nVw",
-  "image": "images/linkedin/2026-06-23-semantic-layer-reporting-tools.jpg"
-},
-{
-  "title": "Tool recommendation: Testing login behaviour sounds simple.",
-  "date": "2026-06-19",
-  "description": "Until you need to test the same registration flow 20 times. For tracking setups, this comes up quite often. Here website owners want to know: ...",
-  "url": "https://www.linkedin.com/posts/lifel_tool-recommendation-testing-login-behaviour-activity-7473638368317440000-AAXl",
-  "image": "images/linkedin/2026-06-19-tool-10minute-mail.jpg"
-},
-{
-  "title": "How do they know? - “How visible are we in AI answers?” — Part 2",
-  "date": "2026-06-16",
-  "description": "In another post, I talked about the new generation of AI-only monitoring tools. But now the more interesting question: How do “classic” SEO tools like Sistrix or Ahrefs actually measure AI visibility?",
-  "url": "https://www.linkedin.com/posts/lifel_how-do-they-know-how-visible-are-we-in-activity-7472543836787912704-zYFN",
-  "image": "images/linkedin/2026-06-16-ai-citation-tools.jpg"
-},
-{
-  "title": "How should you name a file properly?",
-  "date": "2026-06-12",
-  "description": "Who doesn’t know this situation: You save a file somewhere on your computer or in the cloud and think: “How should I name this so I can actually find it again later?”",
-  "url": "https://www.linkedin.com/posts/lifel_how-should-you-name-a-file-properly-who-activity-7471094275032911873-AHIq",
-  "image": "images/linkedin/2026-06-12-example-of-bad-filenaming.jpg"
-},
-{
-  "title": "How visible are we in AI answers?",
-  "date": "2026-06-09",
-  "description": "One of the most asked questions lately. And honestly: measuring AI visibility is currently messy. Today, companies try to approximate AI traffic and AI visibility through multiple signals. Like for example:",
-  "url": "https://www.linkedin.com/posts/lifel_how-visible-are-we-in-ai-answers-one-activity-7470007091211198464-c-Se",
-  "image": "images/linkedin/2026-06-09-ai-visibility-tools.jpg"
-},
-{
-  "title": "How far are you with e-invoicing?",
-  "date": "2026-06-05",
-  "description": "This year I joined the freelancer world. Which also meant: I suddenly had to seriously deal with invoicing.",
-  "url": "https://www.linkedin.com/posts/lifel_how-far-are-you-with-e-invoicing-this-year-activity-7468557620405129216--9cD",
-  "image": "images/linkedin/2026-06-05-self-build-e-invoice-generator.jpg"
-},
-{
-  "title": "Google Tag Manager without consent?",
-  "date": "2026-06-02",
-  "description": "In Germany, the juristically safest approach is usually not to load GTM before consent was given. In practice though, that topic is still heavily discussed.",
-  "url": "https://www.linkedin.com/posts/lifel_google-tag-manager-without-consent-in-germany-activity-7467470389066125314-kIIP",
-  "image": "images/linkedin/2026-06-02-google-tag-manager-via-usercentrics.jpg"
-},
-{
-  "title": "Am I the only person actually thinking in this company?",
-  "date": "2026-05-29",
-  "description": "Let’s be honest: most of us have probably had that thought at least once.",
-  "url": "https://www.linkedin.com/posts/lifel_am-i-the-only-person-actually-thinking-in-activity-7466020718602952706-kgB5",
-  "image": ""
-},
-{
-  "title": "7 simple console checks I often use as a web analyst",
-  "date": "2026-05-26",
-  "description": "Nothing fancy. Just things that I personally often use when debugging tracking...",
-  "url": "https://www.linkedin.com/posts/lifel_7-simple-console-checks-i-often-use-as-a-activity-7464933722056781824-_HdG",
-  "image": "images/linkedin/2026-05-26-performance.getEntriesByType_resource-console-check.jpg"
-},
-{
-  "title": "Tool recommendation: In my daily work, I run a lot of tests",
-  "date": "2026-05-22",
-  "description": "One tool that’s been surprisingly useful for this: monosnap",
-  "url": "https://www.linkedin.com/posts/lifel_tool-recommendation-in-my-daily-work-i-activity-7463484184372596736-Q16a",
-  "image": "images/linkedin/2026-05-22-monosnap-recommendation.jpg"
-},
-{
-  "title": "We set up tracking like always… but page_views don’t show up.",
-  "date": "2026-05-19",
-  "description": "A situation we see quite often after relaunches. Tracking is implemented. GTM is live. Everything looks correct. But...",
-  "url": "https://www.linkedin.com/posts/lifel_we-set-up-tracking-like-always-but-pageviews-activity-7462403479735537664-Rr8X",
-  "image": "images/linkedin/2026-05-19-virtual-page-views.jpg"
-},
-{
-  "title": "I genuinely enjoy going to conferences and events.",
-  "date": "2026-05-15",
-  "description": "But if I could design my own “Wunschkonzert” (the perfect agenda) of talks, it would probably look something like:",
-  "url": "https://www.linkedin.com/posts/lifel_i-genuinely-enjoy-going-to-conferences-and-activity-7460947326413598720-4MNe",
-  "image": ""
-},
-{
-  "title": "Grounding Pages: what are they? And should you rebuild your content around them?",
-  "date": "2026-05-12",
-  "description": "Grounding pages are: Pages that clearly explain what something is ...",
-  "url": "https://www.linkedin.com/posts/lifel_ich-glaube-ich-habe-ein-kleines-luxusproblem-activity-7459897968356188160-zlGk",
-  "image": "images/linkedin/2026-05-12-groundingpages-repsot-hanns-kronenberg.jpg"
-},
-{
-  "title": "International Women’s Day is over.",
-  "date": "2026-05-08",
-  "description": "But something stayed with me. In my field, I still don’t see many women.",
-  "url": "https://www.linkedin.com/posts/lifel_international-womens-day-is-over-but-something-activity-7458410772336037889-Wo5S",
-  "image": ""
-},
-{
-  "title": "Cross-Domain Consent Sharing with Usercentrics: Common Pitfalls",
-  "date": "2026-05-05",
-  "description": "Not because they aren’t useful. But because they don’t work well in a generic template. Content grouping ...",
-  "url": "https://www.linkedin.com/posts/lifel_cross-domain-consent-sharing-with-usercentrics-activity-7457323489105072128-66K8",
-  "image": "images/linkedin/2026-05-05-cross-domain-consent-sharing-usercentrics.jpg"
-},
-{
-  "title": "When I built my AI traffic dashboard, I left a few things out on purpose",
-  "date": "2026-05-01",
-  "description": "Not because they aren’t useful. But because they don’t work well in a generic template. Content grouping ...",
-  "url": "https://www.linkedin.com/posts/lifel_when-i-built-my-ai-traffic-dashboard-link-activity-7455873955501961216-G84q",
-  "image": ""
-},
-{
-  "title": "After building and testing the AI traffic dashboard on a few datasets, some patterns stood out quite clearly:",
-  "date": "2026-04-28",
-  "description": "AI traffic is still small, but highly concentrated. 1. Most Landing Pages get no AI traffic at all. A small number of pages receive the majority of it. (...)",
-  "url": "https://www.linkedin.com/posts/lifel_after-building-and-testing-the-ai-traffic-activity-7454786793536843776-0BHL",
-  "image": "images/linkedin/2026-05-28-ai-traffic-engagement.jpg"
-},
-{
-  "title": "What almost broke my AI Traffic Performance Dashboard",
-  "date": "2026-04-24",
-  "description": "I recently built an AI traffic dashboard (link in the comments) and a few things turned out to be more complex than expected.",
-  "url": "https://www.linkedin.com/posts/lifel_what-almost-broke-my-ai-traffic-performance-activity-7453337190455177216-3_sW",
-  "image": "images/linkedin/2026-04-24-ga4-blend-data.jpg"
-},
-{
-  "title": "I attended my first web analytics event as a freelancer and it hit differently.",
-  "date": "2026-04-21",
-  "description": "I joined Measurecamp Amsterdam, which was also my first time experiencing the MeasureCamp format. Coming from mostly SEO conferences, this was a shift in more ways than one.",
-  "url": "https://www.linkedin.com/posts/lifel_i-attended-my-first-web-analytics-event-as-activity-7452249980947439616-px2h",
-  "image": "images/linkedin/2026-04-21-measurecamp-amsterdam.jpg"
-},
-{
-  "title": "I’ll be at Measurecamp Amsterdam this Saturday (tomorrow).",
-  "date": "2026-04-17",
-  "description": "Looking forward to learning more about AI traffic, measurement setups and how people are adapting their analytics in this space.",
-  "url": "https://www.linkedin.com/posts/lifel_measurecampamsterdam-analyticscommunity-networking-activity-7450800637518360577-4TUF",
-  "image": "images/linkedin/2026-04-17-measurecamp-amsterdam.jpg"
-},
-{
-  "title": "I’ve been working on an AI traffic dashboard and turned it into a free Data Studio template that anyone can use (link in comments).",
-  "date": "2026-04-14",
-  "description": "How it works: 1. Open the template, 2. Click 'Edit & Share' at the top right, 3. Select in the data control at the top left of the page the GA4 property of your choice.",
-  "url": "https://www.linkedin.com/posts/lifel_ive-been-working-on-an-ai-traffic-dashboard-activity-7449713289070022656-EXok",
-  "image": "images/linkedin/2026-04-14-ai-performance-dashboard.jpg"
-},
-{
-  "title": "Talking to heavy AI users made me look up what the broader public is actually doing with AI",
-  "date": "2026-04-10",
-  "description": "Some of my coworkers were heavy AI users. One had built his own agent and even used it to reduce his screen time. Another one was deeply into coding.",
-  "url": "https://www.linkedin.com/posts/lifel_talking-to-heavy-ai-users-made-me-look-up-activity-7448263718414594048-bGL9",
-  "image": "images/linkedin/2026-04-10-understanding-ai-maturity.jpg"
-},
-{
-  "title": "Interesting analysis from Kevin Indig on how AI selects its sources.",
-  "date": "2026-04-07",
-  "description": "One point stood out to me: Ranking well helps, but doesn’t guarantee citation. That’s very much in line with what I’ve been seeing in AI traffic reporting.",
-  "url": "https://www.linkedin.com/posts/lifel_if-you-think-writing-the-best-answer-for-activity-7447199473019011072-u6Jm",
-  "image": "images/linkedin/2026-04-07-a-handful-of-domains-dominate-ai-citations-kevin-indig.jpg"
-},
-{
-  "title": "I recently came across a category of tools that promise better attribution. Even without user consent or cookies.",
-  "date": "2026-04-03",
-  "description": "The idea is: user data, transform it (for ex. hashing, transforming identifiers, etc.) and use it as an “anonymous” identifier.",
-  "url": "https://www.linkedin.com/posts/lifel_i-recently-came-across-a-category-of-tools-activity-7445727090873708544-O3JM",
-  "image": ""
-},
-{
-  "title": "How to know if our SEO (and LLM) web efforts actually drive app conversions? (A rough guideline to get an idea)",
-  "date": "2026-03-31",
-  "description": "In app-first businesses, this is hard to answer because attribution often breaks when the website hands the user over to the App Store / Google Play.",
-  "url": "https://www.linkedin.com/posts/lifel_appattribution-mobilemeasurement-seo-activity-7444639834066862080-wBt8",
-  "image": ""
-},
-{
-  "title": "My biggest “fail” in Web Analytics is actually a repeating one and that’s exactly why I think it’s valuable.",
-  "date": "2026-03-27",
-  "description": "Every few months, I catch myself doing the same thing: Going deep into analysis… and initially overlooking what’s happening in plain sight.",
-  "url": "https://www.linkedin.com/posts/lifel_my-biggest-fail-in-web-analytics-is-actually-activity-7443205545035005952-Imqf",
-  "image": "images/linkedin/2026-03-26-enhanced-measurement-function-ga4.jpg"
-},
-{
-  "title": "I often get asked what the “latest insights” are when it comes to SEO and AI.",
-  "date": "2026-03-24",
-  "description": "There isn’t one simple answer. But this guide by Jo Furnival is a good starting point for one aspect of it. The idea that stands out: Content doesn’t just need to rank. It needs to be usable by models.",
-  "url": "https://www.linkedin.com/posts/lifel_why-your-seo-strategy-still-matters-for-ai-activity-7442118954870919169-baSx",
-  "image": "images/linkedin/2026-03-24-why-your-seo-strategy-still-matters-for-ai-sitebulb.jpg"
-},
-{
-  "title": "There Will Be No “Safe” Career Path Anymore (maybe a pessimistic post?)",
-  "date": "2026-03-20",
-  "description": "Lately, reading about the future of work feels overwhelming. It’s always something like:",
-  "url": "https://www.linkedin.com/posts/lifel_there-will-be-no-safe-career-path-anymore-activity-7440683856690794496-4Jqm",
-  "image": ""
-},
-{
-  "title": "What Should an AI Chatbot Report Actually Tell You?",
-  "date": "2026-03-17",
-  "description": "You may have recently deployed an AI chatbot or you’re about to. Most companies use chatbots for three simple reasons:",
-  "url": "https://www.linkedin.com/posts/lifel_what-should-an-ai-chatbot-report-actually-activity-7439581691146342400-EamN",
-  "image": ""
-},
-{
-  "title": "Is the Career Path of Developers Heading in the Same Direction as Translators and Content Creators?",
-  "date": "2026-03-13",
-  "description": "I recently built my own website with the help of AI. In a few days. Without stress. Without frustration. Without “deeply” knowing how to code. It was exciting. And strangely unsettling.",
-  "url": "https://www.linkedin.com/posts/lifel_is-the-career-path-of-developers-heading-activity-7438162257500557312-dUSN",
-  "image": ""
-},
-{
-  "title": "How to setup a website with AI (first steps)",
-  "date": "2026-03-10",
-  "description": "Here’s a short summary of how I did it: 1. Clarified the goal & scope...",
-  "url": "https://www.linkedin.com/posts/lifel_webdevelopment-aitools-activity-7437044868549505025-_tCV",
-  "image": ""
-},
-{
-  "title": "I Did It: I Built My Website with AI Support",
-  "date": "2026-03-06",
-  "description": "Like many others right now, I created my own website with the help of AI. What’s included: * Homepage * Two service pages * Content overview * Imprint & data privacy page. Tech stack: Next.js (React + TypeScript) on Vercel",
-  "url": "https://www.linkedin.com/posts/lifel_i-did-it-i-built-my-website-with-ai-support-activity-7435595315254042624-fcdI",
-  "image": ""
-},
-{
-  "title": "🚀 Freelancing: Day One (Almost)",
-  "date": "2026-03-03",
-  "description": "March is here and with it, my first official days as a full-time freelancer. Over the past weeks, I’ve gone from “preparing” to “actually doing”:",
-  "url": "https://www.linkedin.com/posts/lifel_lisa-fellinger-web-analytics-tracking-activity-7434508160088059905-PbuS",
-  "image": "images/linkedin/2026-03-03-website-share.jpg"
-},
-{
-  "title": "🚀 Freelancing: Day One (Almost)",
-  "date": "2026-03-03",
-  "description": "March is here and with it, my first official days as a full-time freelancer. Over the past weeks, I’ve gone from “preparing” to “actually doing”:",
-  "url": "https://www.linkedin.com/posts/lifel_lisa-fellinger-web-analytics-tracking-activity-7434508160088059905-PbuS",
-  "image": ""
-},
-{
-  "title": "3 Early Warning Signs a Project Won’t Run Smoothly (and Why I Still Say “Yes”)",
-  "date": "2026-02-27",
-  "description": "I’ve been reflecting on what I’ve learned from past projects. Especially the early signals that tell me whether a collaboration will be smooth… or complicated.",
-  "url": "https://www.linkedin.com/posts/lifel_projectownership-projectmanagement-consulting-activity-7433134283763924992-IJVN",
-  "image": ""
-},
-{
-  "title": "I’m planning to attend 3 events this year. Here’s my current top list:",
-  "date": "2026-02-24",
-  "description": "If anyone from my network is going to one of these too, let me know. It would be great to connect.",
-  "url": "https://www.linkedin.com/posts/lifel_seoevents-analyticsevents-marketingevents-activity-7431971382399299585-ushH",
-  "image": ""
-},
-{
-  "title": "I Built My Own Admin System in Google Sheets (and 'yes', I know it won't scale forever)",
-  "date": "2026-02-17",
-  "description": "As an incoming freelancer, I was looking for a small, simple admin setup.",
-  "url": "https://www.linkedin.com/posts/lifel_freelancing-automation-googlesheets-activity-7429434834625769472-_AFT",
-  "image": "/images/linkedin/2026-02-17-google-sheet-freelance-automation.jpg"
-},
-{
-  "title": "Freelancing is a mindset shift: in how you think about money",
-  "date": "2026-02-13",
-  "description": "When people talk about freelancing, they often focus on flexibility, freedom or working on your own terms.",
-  "url": "https://www.linkedin.com/posts/lifel_freelancing-selfemployment-finance-activity-7428061154024783872-tOc7",
-  "image": "/images/linkedin/2026-02-13-enterprise-demography-eu-2023.jpg"
-},
-{
-  "title": "Why SEO and analytics are still surprisingly disconnected in day-to-day web analytics work even though they’re closely related in theory",
-  "date": "2026-02-10",
-  "description": "In my opinion: one reason is simply focus and time.",
-  "url": "https://www.linkedin.com/posts/lifel_webanalytics-seo-digitalanalytics-activity-7426897955942760448-BfQX",
-  "image": ""
-},
-{
-  "title": "Starting a new chapter in March 🚀",
-  "date": "2026-02-03",
-  "description": "From March on, I’ll be working as a Freelancer in Web Analytics & SEO training & Consulting.",
-  "url": "https://www.linkedin.com/posts/lifel_starting-a-new-chapter-in-march-from-activity-7424361329945337857-2mIU",
-  "image": "/images/lisa_fellinger_linkedin_profile.jpg"
-},
-{
-  "title": "Testing an AI tool for web analytics use cases: first observations",
-  "date": "2026-01-27",
-  "description": "I like testing new AI tools that promise to simplify daily work. I thought sharing what I learn might be helpful to others. ",
-  "url": "https://www.linkedin.com/posts/lifel_i-have-improved-the-functionality-of-the-activity-7421870190356754432-PDw6",
-  "image": "/images/linkedin/2026-01-27-alin-gpt-spy.png"
-},
-{
-  "title": "What AI changed in my analytics work and what it didn’t ",
-  "date": "2026-01-20",
-  "description": "What it changed: - I can write SQL and JavaScript way faster. - My documentation is actually understandable for other people. [...]. What it didn’t change:...",
-  "url": "https://www.linkedin.com/posts/lifel_what-ai-changed-in-my-analytics-work-and-activity-7419287882084913152-zi6a",
-  "image": ""
-},
-{
-  "title": "Misconceptions I had about working in Data Analytics",
-  "date": "2026-01-16",
-  "description": "I came from a strong SEO background when I took my first steps into data analytics. Once I started working as a Data Analytics Consultant, I quickly realized that my idea of the day-to-day work was not always accurate.",
-  "url": "https://www.linkedin.com/posts/lifel_dataanalytics-dataconsulting-activity-7417913897803878400-hsHt",
-  "image": ""
-},
-{
-  "title": "Goodbye to my role as Senior Data Analytics Consultant at DEPT.",
-  "date": "2026-01-13",
-  "description": " With the end of 2025, I closed an important chapter and left my role at DEPT to start something new (more on that soon).",
-  "url": "https://www.linkedin.com/posts/lifel_careermove-dataconsulting-newchapter-activity-7416751139586650112-eQvC",
-  "image": "/images/linkedin/2026-01-13-dept.jpg"
-}]
+    "title": "How I See the Future with AI",
+    "date": "2026-11-27",
+    "description": "A hand-drawn sketch of how I see the future with AI",
+    "url": "https://www.linkedin.com/posts/lifel_just-a-little-hand-drawn-sketch-please-don-share-7531991111108562945-4gyx",
+    "image": "/images/linkedin/2026-11-27-drawing-future-with-ai.jpg"
+  },
+  {
+    "title": "From a Sitemap Workflow to Everyday AI Automation",
+    "date": "2026-11-24",
+    "description": "How a Screaming Frog, Google Cloud Storage and Google Sheets workflow keeps a sitemap up to date and why looking at daily work is a good place to start with AI.",
+    "url": "https://www.linkedin.com/posts/lifel_i-recently-created-a-sitemap-update-workflow-share-7530903826753560579-zwuo",
+    "image": "/images/linkedin/2026-11-24-sitemap-update-workflow-automation.jpg"
+  },
+  {
+    "title": "Recap: SEODay Köln",
+    "date": "2026-11-20",
+    "description": "A recap of SEODay in Cologne, with a look at the SEO and GEO topics from the day.",
+    "url": "https://www.linkedin.com/posts/lifel_seoday-seo-geo-share-7529453708175249408-fDH1",
+    "image": "/images/linkedin/2026-11-20-recap-seo-day-koeln.jpg"
+  },
+  {
+    "title": "Heading to SEODay Köln This Thursday",
+    "date": "2026-11-17",
+    "description": "A short announcement that I'm attending SEODay in Cologne this Thursday.",
+    "url": "https://www.linkedin.com/posts/lifel_this-thursday-im-heading-to-seoday-ai-ugcPost-7528366619388174336-GM-h",
+    "image": "/images/linkedin/2026-11-17-seo-d-ay-koeln-agenda-snapshot.jpg"
+  },
+  {
+    "title": "Pre-Vacation Checklist for Freelancers: What to Sort Out Before You Go Offline",
+    "date": "2026-10-27",
+    "description": "A practical checklist for freelancers to run through before going on vacation, so time off stays truly off.",
+    "url": "https://www.linkedin.com/posts/lifel_for-a-good-reason-a-pre-vacation-checklist-share-7520756541399060480-MWYQ",
+    "image": ""
+  },
+  {
+    "title": "Canaries in the Coal Mine: Six Facts About AI and Jobs, and Why Your Job Will Change Rather Than Disappear",
+    "date": "2026-10-23",
+    "description": "A look at the research on AI's early employment effects, and why the takeaway for analysts and marketers is that roles will change, not vanish.",
+    "url": "https://www.linkedin.com/posts/lifel_canaries-in-the-coal-mine-six-facts-about-share-7519292091332722688-XmHC",
+    "image": "/images/linkedin/2026-10-23-article-teaser-canaries-in-the-coal-mine.jpg"
+  },
+  {
+    "title": "AI Terminology Cheat Sheet for Industry Events",
+    "date": "2026-10-20",
+    "description": "A short vocabulary refresher for AI talks at conferences, so one unfamiliar term doesn't make you lose the thread.",
+    "url": "https://www.linkedin.com/posts/lifel_going-to-an-industry-event-soon-featuring-share-7518204951685386240-JdEN",
+    "image": "/images/linkedin/2026-10-20-ai-vocabulary-in-conferences.jpg"
+  },
+  {
+    "title": "Cookie Consent Banners in Germany: Practice What You Preach",
+    "date": "2026-10-16",
+    "description": "A web analytics consultant's view on consent banners, including why requirements in the German market can be stricter than many expect.",
+    "url": "https://www.linkedin.com/posts/lifel_practice-what-you-preach-on-consent-banners-ugcPost-7516755340676202496-lNqO",
+    "image": "/images/linkedin/2026-10-16-cookie-banner-opt-out-testing.jpg"
+  },
+  {
+    "title": "How to Check Which GTM Containers Are Installed on a Website",
+    "date": "2026-10-13",
+    "description": "How to quickly find out which Google Tag Manager containers run on a site, beyond checking the source code.",
+    "url": "https://www.linkedin.com/posts/lifel_how-did-you-check-so-quickly-which-gtm-containers-share-7515668107823083521-DUmX",
+    "image": "",
+    "featured": true
+  },
+  {
+    "title": "AI Search Meeting Bingo: 7 Phrases That Deserve a Follow-Up Question",
+    "date": "2026-10-09",
+    "description": "A lighthearted bingo of the phrases heard in AI visibility meetings, such as \"we need to be visible in AI\", and the questions worth asking next.",
+    "url": "https://www.linkedin.com/posts/lifel_we-need-to-be-visible-in-ai-or-7-phrases-share-7514218357047357440-EgS0",
+    "image": ""
+  },
+  {
+    "title": "PostHog Tested: Analytics, Heatmaps and Session Replay on a Small Website",
+    "date": "2026-10-06",
+    "description": "Hands-on notes from installing PostHog with an AI-assisted setup: what worked, what needs manual checking, and why privacy and consent are part of the setup.",
+    "url": "https://www.linkedin.com/posts/lifel_do-you-know-posthog-with-ai-tools-appearing-ugcPost-7513131276359454720-D3Ri",
+    "image": "/images/linkedin/2026-10-06-posthog-testing.mov"
+  },
+  {
+    "title": "Naming Freelance Services: Why Consistent Service Names Matter",
+    "date": "2026-10-02",
+    "description": "What freelancing taught me about naming my own services, and why consistent naming across two clear areas of work makes them easier to understand.",
+    "url": "https://www.linkedin.com/posts/lifel_one-thing-ive-learned-about-freelancing-share-7511681559054430208-0Ujz",
+    "image": ""
+  },
+  {
+    "title": "Data Analytics Bingo 🎯",
+    "date": "2026-09-29",
+    "description": "A lighthearted look at the recurring phrases, metrics, and assumptions that keep resurfacing in analytics conversations — often without enough evidence behind them.",
+    "url": "https://www.linkedin.com/posts/lifel_data-analytics-bingo-things-we-say-all-activity-7510594571400040448-PWrO",
+    "image": ""
+  },
+  {
+    "title": "I started freelancing this year and as a newbie, taxes come with quite a few things to figure out.",
+    "date": "2026-09-25",
+    "description": "Freelancing has brought a lot of learning curves — and taxes is one of the more practical, less glamorous ones. A short reflection on what it means to run a small business beyond the actual work.",
+    "url": "https://www.linkedin.com/posts/lifel_i-started-freelancing-this-year-and-as-a-activity-7509145036714876928-d7Oi",
+    "image": "",
+    "featured": true
+  },
+  {
+    "title": "I've been looking more closely at attribution tools lately.",
+    "date": "2026-09-22",
+    "description": "Attribution is becoming more interesting — and more difficult — as cookies, consent, and platform data become less reliable. A short note on where I think the tooling is heading and where it still falls short.",
+    "url": "https://www.linkedin.com/posts/lifel_ive-been-looking-more-closely-at-attribution-activity-7508057950213738496-b2xh",
+    "image": ""
+  },
+  {
+    "title": "Analytics Pioneers Recap",
+    "date": "2026-09-18",
+    "description": "A quick recap from my first visit to Analytics Pioneers: a great mix of practical discussions, smart people, and fresh ideas around measurement, data quality, and the analytics ecosystem.",
+    "url": "https://www.linkedin.com/posts/lifel_recap-of-my-first-visit-to-the-analytics-activity-7506612572205309952-7Kjm",
+    "image": "/images/linkedin/2026-09-18-analytics-pioneers-munich-2026-recap.jpg"
+  },
+  {
+    "title": "Finding the cause of crawl errors can feel like looking for a needle in a haystack.",
+    "date": "2026-09-15",
+    "description": "Crawl errors are a classic SEO problem: simple to describe, but often messy to diagnose. A note on how hard it can be to isolate the real cause when the signals are fragmented and noisy.",
+    "url": "https://www.linkedin.com/posts/lifel_finding-the-cause-of-crawl-errors-can-feel-activity-7505521329777926146-xYzs",
+    "image": "/images/linkedin/2026-09-15-crawl-errors-chart-google-search-console.jpg"
+  },
+  {
+    "title": "Analytics Pioneers' event teaser",
+    "date": "2026-09-11",
+    "description": "A quick teaser ahead of the Analytics Pioneers event: a lot to learn, plenty of relevant conversations, and a strong reminder that the analytics community is still full of brilliant and practical people.",
+    "url": "https://www.linkedin.com/posts/lifel_form-this-weekend-on-i-am-finally-back-in-activity-7504071604788785152-PqBJ",
+    "image": "/images/linkedin/2026-09-11-back-in-munich-visit-analytics-pioneers-event.jpg"
+  },
+  {
+    "title": "We can measure AI visibility. But what does “good” actually look like?",
+    "date": "2026-09-08",
+    "description": "AI visibility is increasingly measurable, but the real challenge is deciding what to optimise for. A short reflection on why visibility metrics are useful — and why they still need context.",
+    "url": "https://www.linkedin.com/posts/lifel_we-can-measure-ai-visibility-but-what-does-activity-7502984460158738432-jJqJ",
+    "image": ""
+  },
+  {
+    "title": "Unpopular AI opinion",
+    "date": "2026-09-04",
+    "description": "A candid take on where AI is often oversold: it can be genuinely useful, but the hype sometimes hides the operational and strategic realities behind it.",
+    "url": "https://www.linkedin.com/posts/lifel_unpopular-opinion-it-seems-like-ai-was-supposed-activity-7501534901410701312-ZOjf",
+    "image": ""
+  },
+  {
+    "title": "My takeaway from my LinkedIn break in August?",
+    "date": "2026-09-01",
+    "description": "After a short break from posting, I came back with a clearer sense of what actually matters online: less pressure, more intention, and better focus on what is worth sharing.",
+    "url": "https://www.linkedin.com/posts/lifel_my-takeaway-from-my-linkedin-break-in-august-activity-7500447519538307072-MIsj",
+    "image": ""
+  },
+  {
+    "title": "I will take a summer break from posting on LinkedIn.",
+    "date": "2026-07-31",
+    "description": "A short note about taking a summer break from posting and why it can be useful to step back from constant publishing without losing momentum altogether.",
+    "url": "https://www.linkedin.com/posts/lifel_a-small-note-for-august-from-posting-on-activity-7488851392888025088-657o",
+    "image": "/images/linkedin/2026-07-31-linkedin-posting-break-august.jpg"
+  },
+  {
+    "title": "UTMs are great. Just not for everything",
+    "date": "2026-07-28",
+    "description": "UTMs are very useful when you want to understand where website visitors came from. But...",
+    "url": "https://www.linkedin.com/posts/lifel_utms-are-great-just-not-for-everything-activity-7487764161679130624-OY5o",
+    "image": "/images/linkedin/2026-07-28-unassigned-traffic-caused-by-utms-ga4-exploration-report.jpg"
+  },
+  {
+    "title": "Simple explanations depend on who is listening",
+    "date": "2026-07-24",
+    "description": "I recently gave an interview about tracking and data protection. My interview partner was a student who does not work in this field.",
+    "url": "https://www.linkedin.com/posts/lifel_simple-explanations-depend-on-who-is-listening-activity-7486314734930247680-eh1F",
+    "image": ""
+  },
+  {
+    "title": "Google Tag Gateway is not equal to server-side Tracking with Google Tag Manager",
+    "date": "2026-07-21",
+    "description": "I recently had this again in a developer conversation for a new project. We were talking about Consent Mode for quite a while.",
+    "url": "https://www.linkedin.com/posts/lifel_ga4-googletagmanager-digitalmarketing-activity-7485232066587189248-29FV",
+    "image": "/images/linkedin/2026-07-21-repost-dana-ditomaso-gtm-vs-gtg.jpg"
+  },
+  {
+    "title": "I post twice a week on LinkedIn",
+    "date": "2026-07-17",
+    "description": "One post is usually more related to my professional field.The other one is usually a bit more personal...",
+    "url": "https://www.linkedin.com/posts/lifel_i-post-twice-a-week-on-linkedin-one-post-activity-7483777924865867777-neYp",
+    "image": "/images/linkedin/2026-07-17-buffer-linkedin-feed.jpg"
+  },
+  {
+    "title": "Test your mobile functionality",
+    "date": "2026-07-14",
+    "description": "How often do we actually test things on mobile?",
+    "url": "https://www.linkedin.com/posts/lifel_test-your-mobile-functionality-on-many-activity-7482690680092409856-E56M",
+    "image": "/images/linkedin/2026-07-14-active-users-by-device-category-ga4.jpg"
+  },
+  {
+    "title": "Freelancing: 3 beliefs I’ve personally already started throwing overboard.",
+    "date": "2026-07-10",
+    "description": "But there are already a few beliefs I can cautiously let go of for myself. 1.Freelancing is lonely, as you don’t have colleagues anymore...",
+    "url": "https://www.linkedin.com/posts/lifel_freelancing-3-beliefs-ive-personally-already-activity-7481241086989012993-CaWV",
+    "image": ""
+  },
+  {
+    "title": "A small note from my side",
+    "date": "2026-06-30",
+    "description": "I’m in Croatia this week and will take a short LinkedIn break as well",
+    "url": "https://www.linkedin.com/posts/lifel_a-small-note-from-my-side-im-in-croatia-activity-7477617254319259648-NMx0",
+    "image": "/images/linkedin/2026-06-30-freelancing-holidays.jpg"
+  },
+  {
+    "title": "Freelancers and holidays",
+    "date": "2026-06-26",
+    "description": "I think this is one of the things that sounds simple from the outside. Just take holidays. But in practice, it can feel a bit more complicated.",
+    "url": "https://www.linkedin.com/posts/lifel_freelancers-and-holidays-i-think-this-is-activity-7476167448652754944-XQOY",
+    "image": ""
+  },
+  {
+    "title": "AI analytics tools: Many new tools and services are currently appearing in the data analytics world.",
+    "date": "2026-06-23",
+    "description": "One category becoming increasingly popular: semantic layer / AI analytics tools. At first glance, they almost feel magical. ",
+    "url": "https://www.linkedin.com/posts/lifel_ai-analytics-tools-many-new-tools-and-services-activity-7475080690238160896-5nVw",
+    "image": "/images/linkedin/2026-06-23-semantic-layer-reporting-tools.jpg"
+  },
+  {
+    "title": "Tool recommendation: Testing login behaviour sounds simple.",
+    "date": "2026-06-19",
+    "description": "Until you need to test the same registration flow 20 times. For tracking setups, this comes up quite often. Here website owners want to know: ...",
+    "url": "https://www.linkedin.com/posts/lifel_tool-recommendation-testing-login-behaviour-activity-7473638368317440000-AAXl",
+    "image": "/images/linkedin/2026-06-19-tool-10minute-mail.jpg"
+  },
+  {
+    "title": "How do they know? - “How visible are we in AI answers?” — Part 2",
+    "date": "2026-06-16",
+    "description": "In another post, I talked about the new generation of AI-only monitoring tools. But now the more interesting question: How do “classic” SEO tools like Sistrix or Ahrefs actually measure AI visibility?",
+    "url": "https://www.linkedin.com/posts/lifel_how-do-they-know-how-visible-are-we-in-activity-7472543836787912704-zYFN",
+    "image": "/images/linkedin/2026-06-16-ai-citation-tools.jpg"
+  },
+  {
+    "title": "How should you name a file properly?",
+    "date": "2026-06-12",
+    "description": "Who doesn’t know this situation: You save a file somewhere on your computer or in the cloud and think: “How should I name this so I can actually find it again later?”",
+    "url": "https://www.linkedin.com/posts/lifel_how-should-you-name-a-file-properly-who-activity-7471094275032911873-AHIq",
+    "image": "/images/linkedin/2026-06-12-example-of-bad-filenaming.jpg"
+  },
+  {
+    "title": "How visible are we in AI answers?",
+    "date": "2026-06-09",
+    "description": "One of the most asked questions lately. And honestly: measuring AI visibility is currently messy. Today, companies try to approximate AI traffic and AI visibility through multiple signals. Like for example:",
+    "url": "https://www.linkedin.com/posts/lifel_how-visible-are-we-in-ai-answers-one-activity-7470007091211198464-c-Se",
+    "image": "/images/linkedin/2026-06-09-ai-visibility-tools.jpg"
+  },
+  {
+    "title": "How far are you with e-invoicing?",
+    "date": "2026-06-05",
+    "description": "This year I joined the freelancer world. Which also meant: I suddenly had to seriously deal with invoicing.",
+    "url": "https://www.linkedin.com/posts/lifel_how-far-are-you-with-e-invoicing-this-year-activity-7468557620405129216--9cD",
+    "image": "/images/linkedin/2026-06-05-self-build-e-invoice-generator.jpg"
+  },
+  {
+    "title": "Google Tag Manager without consent?",
+    "date": "2026-06-02",
+    "description": "In Germany, the juristically safest approach is usually not to load GTM before consent was given. In practice though, that topic is still heavily discussed.",
+    "url": "https://www.linkedin.com/posts/lifel_google-tag-manager-without-consent-in-germany-activity-7467470389066125314-kIIP",
+    "image": "/images/linkedin/2026-06-02-google-tag-manager-via-usercentrics.jpg",
+    "featured": true
+  },
+  {
+    "title": "Am I the only person actually thinking in this company?",
+    "date": "2026-05-29",
+    "description": "Let’s be honest: most of us have probably had that thought at least once.",
+    "url": "https://www.linkedin.com/posts/lifel_am-i-the-only-person-actually-thinking-in-activity-7466020718602952706-kgB5",
+    "image": ""
+  },
+  {
+    "title": "7 simple console checks I often use as a web analyst",
+    "date": "2026-05-26",
+    "description": "Nothing fancy. Just things that I personally often use when debugging tracking...",
+    "url": "https://www.linkedin.com/posts/lifel_7-simple-console-checks-i-often-use-as-a-activity-7464933722056781824-_HdG",
+    "image": "/images/linkedin/2026-05-26-performance.getEntriesByType_resource-console-check.jpg",
+    "featured": true
+  },
+  {
+    "title": "Tool recommendation: In my daily work, I run a lot of tests",
+    "date": "2026-05-22",
+    "description": "One tool that’s been surprisingly useful for this: monosnap",
+    "url": "https://www.linkedin.com/posts/lifel_tool-recommendation-in-my-daily-work-i-activity-7463484184372596736-Q16a",
+    "image": "/images/linkedin/2026-05-22-monosnap-recommendation.jpg"
+  },
+  {
+    "title": "We set up tracking like always… but page_views don’t show up.",
+    "date": "2026-05-19",
+    "description": "A situation we see quite often after relaunches. Tracking is implemented. GTM is live. Everything looks correct. But...",
+    "url": "https://www.linkedin.com/posts/lifel_we-set-up-tracking-like-always-but-pageviews-activity-7462403479735537664-Rr8X",
+    "image": "/images/linkedin/2026-05-19-virtual-page-views.jpg"
+  },
+  {
+    "title": "I genuinely enjoy going to conferences and events.",
+    "date": "2026-05-15",
+    "description": "But if I could design my own “Wunschkonzert” (the perfect agenda) of talks, it would probably look something like:",
+    "url": "https://www.linkedin.com/posts/lifel_i-genuinely-enjoy-going-to-conferences-and-activity-7460947326413598720-4MNe",
+    "image": ""
+  },
+  {
+    "title": "Grounding Pages: what are they? And should you rebuild your content around them?",
+    "date": "2026-05-12",
+    "description": "Grounding pages are: Pages that clearly explain what something is ...",
+    "url": "https://www.linkedin.com/posts/lifel_ich-glaube-ich-habe-ein-kleines-luxusproblem-activity-7459897968356188160-zlGk",
+    "image": "/images/linkedin/2026-05-12-groundingpages-repsot-hanns-kronenberg.jpg"
+  },
+  {
+    "title": "International Women’s Day is over.",
+    "date": "2026-05-08",
+    "description": "But something stayed with me. In my field, I still don’t see many women.",
+    "url": "https://www.linkedin.com/posts/lifel_international-womens-day-is-over-but-something-activity-7458410772336037889-Wo5S",
+    "image": ""
+  },
+  {
+    "title": "Cross-Domain Consent Sharing with Usercentrics: Common Pitfalls",
+    "date": "2026-05-05",
+    "description": "Not because they aren’t useful. But because they don’t work well in a generic template. Content grouping ...",
+    "url": "https://www.linkedin.com/posts/lifel_cross-domain-consent-sharing-with-usercentrics-activity-7457323489105072128-66K8",
+    "image": "/images/linkedin/2026-05-05-cross-domain-consent-sharing-usercentrics.jpg"
+  },
+  {
+    "title": "When I built my AI traffic dashboard, I left a few things out on purpose",
+    "date": "2026-05-01",
+    "description": "Not because they aren’t useful. But because they don’t work well in a generic template. Content grouping ...",
+    "url": "https://www.linkedin.com/posts/lifel_when-i-built-my-ai-traffic-dashboard-link-activity-7455873955501961216-G84q",
+    "image": ""
+  },
+  {
+    "title": "After building and testing the AI traffic dashboard on a few datasets, some patterns stood out quite clearly:",
+    "date": "2026-04-28",
+    "description": "AI traffic is still small, but highly concentrated. 1. Most Landing Pages get no AI traffic at all. A small number of pages receive the majority of it. (...)",
+    "url": "https://www.linkedin.com/posts/lifel_after-building-and-testing-the-ai-traffic-activity-7454786793536843776-0BHL",
+    "image": "/images/linkedin/2026-05-28-ai-traffic-engagement.jpg"
+  },
+  {
+    "title": "What almost broke my AI Traffic Performance Dashboard",
+    "date": "2026-04-24",
+    "description": "I recently built an AI traffic dashboard (link in the comments) and a few things turned out to be more complex than expected.",
+    "url": "https://www.linkedin.com/posts/lifel_what-almost-broke-my-ai-traffic-performance-activity-7453337190455177216-3_sW",
+    "image": "/images/linkedin/2026-04-24-ga4-blend-data.jpg"
+  },
+  {
+    "title": "I attended my first web analytics event as a freelancer and it hit differently.",
+    "date": "2026-04-21",
+    "description": "I joined Measurecamp Amsterdam, which was also my first time experiencing the MeasureCamp format. Coming from mostly SEO conferences, this was a shift in more ways than one.",
+    "url": "https://www.linkedin.com/posts/lifel_i-attended-my-first-web-analytics-event-as-activity-7452249980947439616-px2h",
+    "image": "/images/linkedin/2026-04-21-measurecamp-amsterdam.jpg"
+  },
+  {
+    "title": "I’ll be at Measurecamp Amsterdam this Saturday (tomorrow).",
+    "date": "2026-04-17",
+    "description": "Looking forward to learning more about AI traffic, measurement setups and how people are adapting their analytics in this space.",
+    "url": "https://www.linkedin.com/posts/lifel_measurecampamsterdam-analyticscommunity-networking-activity-7450800637518360577-4TUF",
+    "image": "/images/linkedin/2026-04-17-measurecamp-amsterdam.jpg"
+  },
+  {
+    "title": "I’ve been working on an AI traffic dashboard and turned it into a free Data Studio template that anyone can use (link in comments).",
+    "date": "2026-04-14",
+    "description": "How it works: 1. Open the template, 2. Click 'Edit & Share' at the top right, 3. Select in the data control at the top left of the page the GA4 property of your choice.",
+    "url": "https://www.linkedin.com/posts/lifel_ive-been-working-on-an-ai-traffic-dashboard-activity-7449713289070022656-EXok",
+    "image": "/images/linkedin/2026-04-14-ai-performance-dashboard.jpg"
+  },
+  {
+    "title": "Talking to heavy AI users made me look up what the broader public is actually doing with AI",
+    "date": "2026-04-10",
+    "description": "Some of my coworkers were heavy AI users. One had built his own agent and even used it to reduce his screen time. Another one was deeply into coding.",
+    "url": "https://www.linkedin.com/posts/lifel_talking-to-heavy-ai-users-made-me-look-up-activity-7448263718414594048-bGL9",
+    "image": "/images/linkedin/2026-04-10-understanding-ai-maturity.jpg"
+  },
+  {
+    "title": "Interesting analysis from Kevin Indig on how AI selects its sources.",
+    "date": "2026-04-07",
+    "description": "One point stood out to me: Ranking well helps, but doesn’t guarantee citation. That’s very much in line with what I’ve been seeing in AI traffic reporting.",
+    "url": "https://www.linkedin.com/posts/lifel_if-you-think-writing-the-best-answer-for-activity-7447199473019011072-u6Jm",
+    "image": "/images/linkedin/2026-04-07-a-handful-of-domains-dominate-ai-citations-kevin-indig.jpg"
+  },
+  {
+    "title": "I recently came across a category of tools that promise better attribution. Even without user consent or cookies.",
+    "date": "2026-04-03",
+    "description": "The idea is: user data, transform it (for ex. hashing, transforming identifiers, etc.) and use it as an “anonymous” identifier.",
+    "url": "https://www.linkedin.com/posts/lifel_i-recently-came-across-a-category-of-tools-activity-7445727090873708544-O3JM",
+    "image": ""
+  },
+  {
+    "title": "How to know if our SEO (and LLM) web efforts actually drive app conversions? (A rough guideline to get an idea)",
+    "date": "2026-03-31",
+    "description": "In app-first businesses, this is hard to answer because attribution often breaks when the website hands the user over to the App Store / Google Play.",
+    "url": "https://www.linkedin.com/posts/lifel_appattribution-mobilemeasurement-seo-activity-7444639834066862080-wBt8",
+    "image": ""
+  },
+  {
+    "title": "My biggest “fail” in Web Analytics is actually a repeating one and that’s exactly why I think it’s valuable.",
+    "date": "2026-03-27",
+    "description": "Every few months, I catch myself doing the same thing: Going deep into analysis… and initially overlooking what’s happening in plain sight.",
+    "url": "https://www.linkedin.com/posts/lifel_my-biggest-fail-in-web-analytics-is-actually-activity-7443205545035005952-Imqf",
+    "image": "/images/linkedin/2026-03-26-enhanced-measurement-function-ga4.jpg",
+    "featured": true
+  },
+  {
+    "title": "I often get asked what the “latest insights” are when it comes to SEO and AI.",
+    "date": "2026-03-24",
+    "description": "There isn’t one simple answer. But this guide by Jo Furnival is a good starting point for one aspect of it. The idea that stands out: Content doesn’t just need to rank. It needs to be usable by models.",
+    "url": "https://www.linkedin.com/posts/lifel_why-your-seo-strategy-still-matters-for-ai-activity-7442118954870919169-baSx",
+    "image": "/images/linkedin/2026-03-24-why-your-seo-strategy-still-matters-for-ai-sitebulb.jpg"
+  },
+  {
+    "title": "There Will Be No “Safe” Career Path Anymore (maybe a pessimistic post?)",
+    "date": "2026-03-20",
+    "description": "Lately, reading about the future of work feels overwhelming. It’s always something like:",
+    "url": "https://www.linkedin.com/posts/lifel_there-will-be-no-safe-career-path-anymore-activity-7440683856690794496-4Jqm",
+    "image": ""
+  },
+  {
+    "title": "What Should an AI Chatbot Report Actually Tell You?",
+    "date": "2026-03-17",
+    "description": "You may have recently deployed an AI chatbot or you’re about to. Most companies use chatbots for three simple reasons:",
+    "url": "https://www.linkedin.com/posts/lifel_what-should-an-ai-chatbot-report-actually-activity-7439581691146342400-EamN",
+    "image": ""
+  },
+  {
+    "title": "Is the Career Path of Developers Heading in the Same Direction as Translators and Content Creators?",
+    "date": "2026-03-13",
+    "description": "I recently built my own website with the help of AI. In a few days. Without stress. Without frustration. Without “deeply” knowing how to code. It was exciting. And strangely unsettling.",
+    "url": "https://www.linkedin.com/posts/lifel_is-the-career-path-of-developers-heading-activity-7438162257500557312-dUSN",
+    "image": ""
+  },
+  {
+    "title": "How to setup a website with AI (first steps)",
+    "date": "2026-03-10",
+    "description": "Here’s a short summary of how I did it: 1. Clarified the goal & scope...",
+    "url": "https://www.linkedin.com/posts/lifel_webdevelopment-aitools-activity-7437044868549505025-_tCV",
+    "image": ""
+  },
+  {
+    "title": "I Did It: I Built My Website with AI Support",
+    "date": "2026-03-06",
+    "description": "Like many others right now, I created my own website with the help of AI. What’s included: * Homepage * Two service pages * Content overview * Imprint & data privacy page. Tech stack: Next.js (React + TypeScript) on Vercel",
+    "url": "https://www.linkedin.com/posts/lifel_i-did-it-i-built-my-website-with-ai-support-activity-7435595315254042624-fcdI",
+    "image": ""
+  },
+  {
+    "title": "🚀 Freelancing: Day One (Almost)",
+    "date": "2026-03-03",
+    "description": "March is here and with it, my first official days as a full-time freelancer. Over the past weeks, I’ve gone from “preparing” to “actually doing”:",
+    "url": "https://www.linkedin.com/posts/lifel_lisa-fellinger-web-analytics-tracking-activity-7434508160088059905-PbuS",
+    "image": "/images/linkedin/2026-03-03-website-share.jpg",
+    "featured": true
+  },
+  {
+    "title": "3 Early Warning Signs a Project Won’t Run Smoothly (and Why I Still Say “Yes”)",
+    "date": "2026-02-27",
+    "description": "I’ve been reflecting on what I’ve learned from past projects. Especially the early signals that tell me whether a collaboration will be smooth… or complicated.",
+    "url": "https://www.linkedin.com/posts/lifel_projectownership-projectmanagement-consulting-activity-7433134283763924992-IJVN",
+    "image": ""
+  },
+  {
+    "title": "I’m planning to attend 3 events this year. Here’s my current top list:",
+    "date": "2026-02-24",
+    "description": "If anyone from my network is going to one of these too, let me know. It would be great to connect.",
+    "url": "https://www.linkedin.com/posts/lifel_seoevents-analyticsevents-marketingevents-activity-7431971382399299585-ushH",
+    "image": ""
+  },
+  {
+    "title": "I Built My Own Admin System in Google Sheets (and 'yes', I know it won't scale forever)",
+    "date": "2026-02-17",
+    "description": "As an incoming freelancer, I was looking for a small, simple admin setup.",
+    "url": "https://www.linkedin.com/posts/lifel_freelancing-automation-googlesheets-activity-7429434834625769472-_AFT",
+    "image": "/images/linkedin/2026-02-17-google-sheet-freelance-automation.jpg",
+    "featured": true
+  },
+  {
+    "title": "Freelancing is a mindset shift: in how you think about money",
+    "date": "2026-02-13",
+    "description": "When people talk about freelancing, they often focus on flexibility, freedom or working on your own terms.",
+    "url": "https://www.linkedin.com/posts/lifel_freelancing-selfemployment-finance-activity-7428061154024783872-tOc7",
+    "image": "/images/linkedin/2026-02-13-enterprise-demography-eu-2023.jpg"
+  },
+  {
+    "title": "Why SEO and analytics are still surprisingly disconnected in day-to-day web analytics work even though they’re closely related in theory",
+    "date": "2026-02-10",
+    "description": "In my opinion: one reason is simply focus and time.",
+    "url": "https://www.linkedin.com/posts/lifel_webanalytics-seo-digitalanalytics-activity-7426897955942760448-BfQX",
+    "image": ""
+  },
+  {
+    "title": "Starting a new chapter in March 🚀",
+    "date": "2026-02-03",
+    "description": "From March on, I’ll be working as a Freelancer in Web Analytics & SEO training & Consulting.",
+    "url": "https://www.linkedin.com/posts/lifel_starting-a-new-chapter-in-march-from-activity-7424361329945337857-2mIU",
+    "image": "/images/lisa_fellinger_linkedin_profile.jpg",
+    "featured": true
+  },
+  {
+    "title": "Testing an AI tool for web analytics use cases: first observations",
+    "date": "2026-01-27",
+    "description": "I like testing new AI tools that promise to simplify daily work. I thought sharing what I learn might be helpful to others. ",
+    "url": "https://www.linkedin.com/posts/lifel_i-have-improved-the-functionality-of-the-activity-7421870190356754432-PDw6",
+    "image": "/images/linkedin/2026-01-27-alin-gpt-spy.png"
+  },
+  {
+    "title": "What AI changed in my analytics work and what it didn’t ",
+    "date": "2026-01-20",
+    "description": "What it changed: - I can write SQL and JavaScript way faster. - My documentation is actually understandable for other people. [...]. What it didn’t change:...",
+    "url": "https://www.linkedin.com/posts/lifel_what-ai-changed-in-my-analytics-work-and-activity-7419287882084913152-zi6a",
+    "image": "",
+    "featured": true
+  },
+  {
+    "title": "Misconceptions I had about working in Data Analytics",
+    "date": "2026-01-16",
+    "description": "I came from a strong SEO background when I took my first steps into data analytics. Once I started working as a Data Analytics Consultant, I quickly realized that my idea of the day-to-day work was not always accurate.",
+    "url": "https://www.linkedin.com/posts/lifel_dataanalytics-dataconsulting-activity-7417913897803878400-hsHt",
+    "image": ""
+  },
+  {
+    "title": "Goodbye to my role as Senior Data Analytics Consultant at DEPT.",
+    "date": "2026-01-13",
+    "description": " With the end of 2025, I closed an important chapter and left my role at DEPT to start something new (more on that soon).",
+    "url": "https://www.linkedin.com/posts/lifel_careermove-dataconsulting-newchapter-activity-7416751139586650112-eQvC",
+    "image": "/images/linkedin/2026-01-13-dept.jpg",
+    "featured": true
+  }
+]
