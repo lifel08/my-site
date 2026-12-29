@@ -12,6 +12,7 @@ export type ArticleMeta = {
   date: string;
   description?: string;
   youtubeId?: string;
+  topics?: string[];
 };
 
 function assertSafeSlug(slug: string) {
@@ -39,10 +40,19 @@ export function getAllArticles(): ArticleMeta[] {
       date: String(data.date ?? ""),
       description: data.description ? String(data.description) : undefined,
       youtubeId: data.youtubeId ? String(data.youtubeId) : undefined,
+      topics: Array.isArray(data.topics)
+        ? data.topics.map((topic: unknown) => String(topic))
+        : undefined,
+      noindex: Array.isArray(data.robots)
+        ? data.robots.some((value: unknown) => String(value).toLowerCase().includes("noindex"))
+        : String(data.robots ?? "").toLowerCase().includes("noindex"),
     };
   });
 
-  return articles.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  return articles
+    // example-article's noindex override is currently defined per slug in its route metadata.
+    .filter((article) => !article.noindex && article.slug !== "example-article")
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 }
 
 export function getArticleSource(slug: string): { meta: ArticleMeta; mdx: string } {
@@ -67,6 +77,9 @@ export function getArticleSource(slug: string): { meta: ArticleMeta; mdx: string
       date: String(data.date ?? ""),
       description: data.description ? String(data.description) : undefined,
       youtubeId: data.youtubeId ? String(data.youtubeId) : undefined,
+      topics: Array.isArray(data.topics)
+        ? data.topics.map((topic: unknown) => String(topic))
+        : undefined,
     },
     mdx: content,
   };
@@ -79,6 +92,8 @@ export type LinkedInMeta = {
   description?: string;
   url: string;
   image?: string;
+  topics?: string[];
+  featured?: boolean;
 };
 
 export function getLinkedInPosts(): LinkedInMeta[] {
@@ -103,6 +118,10 @@ export function getLinkedInPosts(): LinkedInMeta[] {
       description: x.description ? String(x.description) : undefined,
       url: String(x.url),
       image: x.image ? String(x.image) : undefined,
+      topics: Array.isArray(x.topics)
+        ? x.topics.map((topic: unknown) => String(topic))
+        : undefined,
+      featured: typeof x.featured === "boolean" ? x.featured : undefined,
     }))
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 }

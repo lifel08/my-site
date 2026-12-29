@@ -1,9 +1,8 @@
-"use client";
+"use client"; // Required for interactive filter state and button click handling.
 
-import { useCallback, useState } from "react";
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import posthog from "posthog-js";
 
 type FeedItem =
   | {
@@ -13,6 +12,8 @@ type FeedItem =
       description?: string;
       url: string;
       image?: string;
+      topics: import("@/lib/publication-topics").PublicationTopic[];
+      featured?: boolean;
     }
   | {
       type: "article";
@@ -20,6 +21,8 @@ type FeedItem =
       date: string;
       description?: string;
       slug: string;
+      topics: import("@/lib/publication-topics").PublicationTopic[];
+      featured?: boolean;
     };
 
 function LinkedInCard({ item }: { item: Extract<FeedItem, { type: "linkedin" }> }) {
@@ -127,69 +130,75 @@ function ArticleCard({ item }: { item: Extract<FeedItem, { type: "article" }> })
   );
 }
 
-export function PublicationsClient({
-  initialItems,
-  initialNextOffset,
-  initialHasMore,
-}: {
-  initialItems: FeedItem[];
-  initialNextOffset: number;
-  initialHasMore: boolean;
-}) {
-  const [items, setItems] = useState<FeedItem[]>(initialItems);
-  const [nextOffset, setNextOffset] = useState(initialNextOffset);
-  const [hasMore, setHasMore] = useState(initialHasMore);
-  const [loading, setLoading] = useState(false);
+type FilterId = "all" | "seo" | "ai-visibility" | "web-analytics" | "freelancing" | "top-posts";
 
-  const loadMore = useCallback(async () => {
-    if (!hasMore || loading) return;
+const FILTERS: { id: FilterId; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "top-posts", label: "Top posts" },
+  { id: "web-analytics", label: "Web Analytics" },
+  { id: "ai-visibility", label: "AI Visibility" },
+  { id: "seo", label: "SEO" },
+  { id: "freelancing", label: "Freelancing" },
+];
 
-    setLoading(true);
-    try {
-      const res = await fetch(`/api/publications?offset=${nextOffset}&limit=12`, { cache: "no-store" });
-      if (!res.ok) throw new Error("fetch_failed");
+export function PublicationsClient({ items }: { items: FeedItem[] }) {
+  const [activeFilter, setActiveFilter] = useState<FilterId>("all");
 
-      const data: {
-        items: FeedItem[];
-        nextOffset: number;
-        hasMore: boolean;
-      } = await res.json();
+  const countForFilter = (filter: FilterId) => {
+    if (filter === "all") return items.length;
+    if (filter === "top-posts") return items.filter((item) => item.featured === true).length;
+    return items.filter((item) => item.topics.includes(filter)).length;
+  };
 
-      setItems((prev) => [...prev, ...data.items]);
-      posthog.capture("publications_more_loaded", {
-        items_loaded: data.items.length,
-      });
-      setNextOffset(data.nextOffset);
-      setHasMore(data.hasMore);
-    } finally {
-      setLoading(false);
-    }
-  }, [hasMore, loading, nextOffset]);
+  const matchesFilter = (item: FeedItem) => {
+    if (activeFilter === "all") return true;
+    if (activeFilter === "top-posts") return item.featured === true;
+    return item.topics.includes(activeFilter);
+  };
+
+  const visibleCount = items.filter(matchesFilter).length;
 
   return (
     <div className="space-y-6">
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-       {items.map((item, idx) =>
-        item.type === "linkedin" ? (
-          <LinkedInCard key={`li:${item.url}:${idx}`} item={item} />
-       ) : (
-          <ArticleCard key={`a:${item.slug}:${idx}`} item={item} />
-       )
-   )}
+      <div
+        role="group"
+        aria-label="Filter publications"
+        className="flex flex-wrap gap-2"
+      >
+        {FILTERS.map((filter) => {
+          const active = activeFilter === filter.id;
+          return (
+            <button
+              key={filter.id}
+              type="button"
+              aria-pressed={active}
+              onClick={() => setActiveFilter(filter.id)}
+              className={`rounded-full border border-neutral-300 px-3 py-2 text-sm font-medium text-neutral-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff6400] ${active ? "border-[#FF6400] bg-[#fafafa] text-black shadow-md" : ""}`}
+            >
+              {filter.label} ({countForFilter(filter.id)})
+            </button>
+          );
+        })}
       </div>
 
-      {hasMore ? (
-        <div className="flex justify-center">
-          <button
-            type="button"
-            onClick={loadMore}
-            disabled={loading}
-            className="rounded-full border border-neutral-300 bg-white px-4 py-2 text-sm text-neutral-800 hover:bg-neutral-50 disabled:opacity-60"
-          >
-            {loading ? "Loading…" : "Load more"}
-          </button>
-        </div>
+      {visibleCount === 0 ? (
+        <p className="text-neutral-700">No publications match this filter.</p>
       ) : null}
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+        {items.map((item, idx) => (
+          <div
+            key={item.type === "linkedin" ? `li:${item.url}:${idx}` : `a:${item.slug}:${idx}`}
+            hidden={!matchesFilter(item)}
+          >
+            {item.type === "linkedin" ? (
+              <LinkedInCard item={item} />
+            ) : (
+              <ArticleCard item={item} />
+            )}
+          </div>
+        ))}
+      </div>
     </div>
   );
 }

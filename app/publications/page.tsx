@@ -1,5 +1,6 @@
 // app/publications/page.tsx
 import { getAllArticles, getLinkedInPosts } from "@/lib/content";
+import { getTopics } from "@/lib/publication-topics";
 import { PublicationsClient } from "./PublicationsClient";
 import { buildMetadata } from "@/lib/seo";
 import { JsonLd, jsonLdBreadcrumb } from "@/lib/structured-data";
@@ -12,8 +13,18 @@ type FeedItem =
       description?: string;
       url: string;
       image?: string;
+      topics: import("@/lib/publication-topics").PublicationTopic[];
+      featured?: boolean;
     }
-  | { type: "article"; title: string; date: string; description?: string; slug: string };
+  | {
+      type: "article";
+      title: string;
+      date: string;
+      description?: string;
+      slug: string;
+      topics: import("@/lib/publication-topics").PublicationTopic[];
+      featured?: boolean;
+    };
 
 function sortByDateDesc(items: FeedItem[]) {
   return [...items].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
@@ -41,7 +52,9 @@ export default function ContentHubPage() {
       date: p.date,
       description: p.description,
       url: p.url,
-      image: (p as any).image as string | undefined,
+      image: p.image,
+      topics: getTopics({ title: p.title, description: p.description, topics: p.topics }),
+      featured: p.featured,
     })),
     ...articles.map((a) => ({
       type: "article" as const,
@@ -49,10 +62,9 @@ export default function ContentHubPage() {
       title: a.title,
       date: a.date,
       description: a.description,
+      topics: getTopics({ title: a.title, description: a.description, topics: a.topics }),
     })),
   ]);
-
-  const initial = feed.slice(0, 12);
 
   const breadcrumb = jsonLdBreadcrumb([
     { name: "Home", path: "/" },
@@ -70,13 +82,9 @@ export default function ContentHubPage() {
         </header>
 
         <section className="space-y-4">
-          <h2 className="text-2xl font-semibold">Latest</h2>
+          <h2 className="text-2xl font-semibold">Newest</h2>
 
-          <PublicationsClient
-            initialItems={initial}
-            initialNextOffset={initial.length}
-            initialHasMore={initial.length < feed.length}
-          />
+          <PublicationsClient items={feed} />
         </section>
       </div>
     </>
